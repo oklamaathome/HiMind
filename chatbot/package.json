@@ -1,0 +1,17 @@
+{
+  "name": "himind-chatbot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "HiMind chatbot modules (detection, response generation, knowledge base)",
+  "scripts": {
+    "test": "node --test detection/__tests__/detection.test.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "zod": "^3.23.8"
+  },
+  "engines": {
+    "node": ">=18.18"
+  }
+}

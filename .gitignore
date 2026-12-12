@@ -1,0 +1,73 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+chatbot/node_modules/
+
+# Build outputs
+frontend/dist/
+frontend/dist-ssr/
+
+# Environment variables (never commit secrets)
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+chatbot/.env
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Python cache and testing
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Python environments
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
+
+# Node dependencies
+**/node_modules/
+
+# Build files
+**/dist/
+**/build/
+# Local tooling
+.claude/
+
+# Large model weights (download from Hugging Face: Alina07Amir/himind-emotion-roberta)
+emotion-service/model/model.safetensors
+emotion-service/model/.cache/
+**/.hf_cache/
+
+# Duplicate clone and local tooling
+himind-vercel/
+.claude/
+docs/*.html
+
+# Office lock files
+~$*
