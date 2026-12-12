@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 RES = json.load(open(os.path.join(HERE, "evaluation", "results.json"), encoding="utf-8"))
 A, B = RES["partA"], RES["partB"]
 LIVE = "http://187.127.115.179:8080"
-REPO = "https://github.com/sizzlingish/himind"
+REPO = "https://github.com/oklamaathome/HiMind"
 TODAY = date.today().strftime("%d %B %Y")
 e = html.escape
 

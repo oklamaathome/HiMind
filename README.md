@@ -1,6 +1,6 @@
 # HiMind: AI mental-wellbeing companion for university students
 
-**Live app:** http://187.127.115.179:8080 · CS-451 Final Project · **Track B (Product)**
+**Live app:** http://187.127.115.179:8080 · **Repo:** https://github.com/oklamaathome/HiMind · CS-451 Final Project · **Track B (Product)**
 
 HiMind is a mental-wellbeing web platform with self-check screening tests, articles, a mood journal, guided activities and verified professionals. Its chatbot **Mindi** reads each message with a **fine-tuned RoBERTa emotion model** and an LLM analysis layer. It shows the user their emotions, intensity, stress level and intent, replies with safe and supportive guidance, recommends relevant HiMind content, and can produce a downloadable **psychological wellbeing report (PDF)**.
 
